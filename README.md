@@ -38,7 +38,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=05cd62b7-cb04-4a0b-b6d6-ec4066b682fd&layout=compact&theme=tokyonight&hide_border=true&card_width=450&v=3" alt="WakaTime Stats" width="450"/>
+  <img src="https://github-stats-extended.vercel.app/api/wakatime?username=05cd62b7-cb04-4a0b-b6d6-ec4066b682fd&layout=compact&theme=tokyonight&hide_border=true&card_width=450&v=4" alt="WakaTime Stats" width="450"/>
 </p>
 
 ---
